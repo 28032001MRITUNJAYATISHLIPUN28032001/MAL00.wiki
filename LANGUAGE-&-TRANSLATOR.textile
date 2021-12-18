@@ -1,0 +1,12 @@
+In this world language is very precious for communication. So for sharing information through communication language plays an important role. The way of communication between two things is called as language. The communication between computer systems called as programming language.
+Programming language is combination of instruction or source codes which perform some specific tasks for a system. Programming language is also used for communication between computer systems.
+Human beings used so many types of language to communicate with each other like English, French, and so many other languages but in technical platforms systems used binary number system to communicate with each other. **Binary number which contain only 0 and 1**.
+
+***
+
+so the question is how human beings understand the language of their system or other systems. The solution of the question is using *TRANSLATOR*.
+Basically *TRANSLATOR* is a process which is used to convert one source language to another target language. In computer system we used translator to convert the **Low-Level Language** which is in _binary 0 & 1_ format to **High-Level Language** which is _understandable by human language_. 
+Basically *TRANSLATOR* classified into three types
+# *COMPILER*
+# *INTERPRETER*
+# *ASSEMBLER*
