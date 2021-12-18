@@ -1,0 +1,14 @@
+*_COMPILER :_*
+*COMPILER* is a program which is used for translating one source language to another target language. When a user write some lines of source code and try to execute that code in that time compiler translate the entire source code from **High-Level Language** to **Low-Level Language**.
+
+_FEATURE OF COMPILER:_
+👉 It translate the entire source code from source language to target language.
+👉 If there is a single syntax error in the source code the compiler will not translate until the source code is error free.
+👉 The translation speed of compiler is faster than other translators.
+👉 When a compiler compile an error-free code it produce an object code after compilation which is used for execution process.
+
+*_TYPES OF COMPILER:_*
+👉 _CROSS COMPILER:_
+The cross compiler is a type of translator that runs the source code in one machine but produce a specific type of object code that can run at different platform or system. 
+👉 _NATIVE COMPILER:_
+The native compiler is a type of compiler which translate the source code for the same system on which it execute.
