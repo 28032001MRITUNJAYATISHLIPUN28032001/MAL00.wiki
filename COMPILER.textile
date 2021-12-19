@@ -1,7 +1,7 @@
 *_COMPILER :_*
 *COMPILER* is a program which is used for translating one source language to another target language. When a user write some lines of source code and try to execute that code in that time compiler translate the entire source code from **High-Level Language** to **Low-Level Language**.
 
-_FEATURE OF COMPILER:_
+_FEATURE OF COMPILER :_
 👉 It translate the entire source code from source language to target language.
 👉 If there is a single syntax error in the source code the compiler will not translate until the source code is error free.
 👉 The translation speed of compiler is faster than other translators.
