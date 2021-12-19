@@ -9,6 +9,6 @@ _FEATURE OF COMPILER:_
 
 *_TYPES OF COMPILER:_*
 👉 _CROSS COMPILER:_
-The cross compiler is a type of translator that runs the source code in one machine but produce a specific type of object code that can run at different platform or system. 
+The cross compiler is a type of translator that runs the source code in one machine but produce a specific type of object code that can run at another machine. 
 👉 _NATIVE COMPILER:_
 The native compiler is a type of compiler which translate the source code for the same system on which it execute.
