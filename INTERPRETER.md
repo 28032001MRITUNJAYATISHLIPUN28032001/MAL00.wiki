@@ -1,0 +1,2 @@
+**INTREPRETER:**
+Interpreter is a type of translator which will convert each instruction or source code from High-Level Language to Low-Level machine language by reads the source code line by line until the entire source code is completely executed.
