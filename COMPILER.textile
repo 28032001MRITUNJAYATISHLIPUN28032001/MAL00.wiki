@@ -6,9 +6,3 @@ _FEATURE OF COMPILER:_
 👉 If there is a single syntax error in the source code the compiler will not translate until the source code is error free.
 👉 The translation speed of compiler is faster than other translators.
 👉 When a compiler compile an error-free code it produce an object code after compilation which is used for execution process.
-
-*_TYPES OF COMPILER:_*
-👉 _CROSS COMPILER:_
-The cross compiler is a type of translator that runs the source code in one machine but produce a specific type of object code that can run at another machine. 
-👉 _NATIVE COMPILER:_
-The native compiler is a type of compiler which translate the source code for the same system on which it execute.
