@@ -1,2 +1,2 @@
 **_ASSEMBLER :_**
-**ASSEMBLER** is a type of translator which translate assembly-level language to machine-level language. the source language of this translator is Assembly-Level Language and the target language is Machine-Level Language.
+**ASSEMBLER** is a type of translator which translate assembly-level language to machine-level language. The source language of this translator is Assembly-Level Language and the target language is Machine-Level Language.
